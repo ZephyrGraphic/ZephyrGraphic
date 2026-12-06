@@ -1,4 +1,6 @@
-<h1 align="center">Haikal Hamdani</h1>
+<p align="center">
+  <img src="./banner-pixel.png" alt="M. Z. Haikal Hamdani (Kai.Dev / Zep.Dev) — Software Developer & DevOps Engineer" />
+</p>
 
 <p align="center">
   <strong>Software Developer &amp; DevOps Engineer</strong> · Indonesia 🇮🇩
@@ -13,17 +15,25 @@
 
 ---
 
-## 👨‍💻 About
+## ▸ PLAYER PROFILE
 
-I'm Haikal (M. Z. Haikal Hamdani), a software developer and DevOps engineer based in Indonesia, and a final-year Information Systems student at **Universitas Nusa Putra**.
+I'm Haikal (M. Z. Haikal Hamdani), a software developer and DevOps engineer based in Indonesia, and a final-year Information Systems student at **Universitas Nusa Putra**. In dev communities I'm also known as **Kai.Dev** / **Zep.Dev**.
 
 My current focus is **Muse Nexus** — an Android app (Kotlin, Jetpack Compose) that orchestrates multiple Muse.ai accounts with isolated sessions and group relay & pooling — alongside **WEMAC**, a closed-source multi-account AI manager for Android & Windows (Tauri 2, Rust), client web work (digital invitations, company profiles, e-commerce, information systems), and CI/CD pipelines that build, sign, and release software automatically.
+
+My workflow is **AI-assisted**: I orchestrate multiple AI agents as one team — designing, delegating, and reviewing their work until it ships.
 
 Outside of code, I run **Zephyr7K**, an Indonesian horror short-form video channel, and write the **GAIA ONLINE** web novel.
 
 > *Saya membangun aplikasi dan website dari Indonesia — dari aplikasi Android Kotlin sampai undangan digital.*
 
-## 🛠️ Tech Stack
+## ▸ PLAY STYLE
+
+- **AI-assisted development** — design, delegate to a team of AI agents, then review everything before it ships.
+- **Verify before release** — builds are checked against real behavior, never assumptions.
+- **Signed, automated releases** — CI/CD pipelines build, sign, and publish every version.
+
+## ▸ INVENTORY — Tech Stack
 
 **Languages**
 
@@ -45,7 +55,7 @@ Outside of code, I run **Zephyr7K**, an Indonesian horror short-form video chann
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 🚀 Featured Projects
+## ▸ SELECTED WORKS
 
 ### [Muse Nexus](https://github.com/ZephyrGraphic/muse-nexus)
 
@@ -63,25 +73,34 @@ Outside of code, I run **Zephyr7K**, an Indonesian horror short-form video chann
 
 | Project | What it is |
 |---|---|
-| [siwira](https://github.com/ZephyrGraphic/siwira) | Mobile-first web app for student entrepreneurs (Information Systems) |
-| [pustaka-pangkalan](https://github.com/ZephyrGraphic/pustaka-pangkalan) | Digital library app — Next.js & TypeScript |
-| [undangan-digital](https://github.com/ZephyrGraphic/undangan-digital) | Digital wedding invitation platform — Next.js, Prisma |
-| [e-commerce-trendiqueai](https://github.com/ZephyrGraphic/e-commerce-trendiqueai) | E-commerce website — Next.js & TypeScript |
-| [fixie-bekas](https://github.com/ZephyrGraphic/fixie-bekas) | Buy & sell marketplace for used fixie bikes |
+| [siwira](https://github.com/ZephyrGraphic/siwira) | Mobile-first web app for student entrepreneurs (Information Systems, Universitas Nusa Putra) |
+| [pustaka-pangkalan](https://github.com/ZephyrGraphic/pustaka-pangkalan) | Digital library app — catalog, borrowing, returns, members, and fines (Next.js & TypeScript) |
+| [e-commerce-trendiqueai](https://github.com/ZephyrGraphic/e-commerce-trendiqueai) | E-commerce website with product catalog and a complete storefront experience |
+| [skia-forum](https://github.com/ZephyrGraphic/skia-forum) | Discussion forum built with Next.js — threads, replies, and community interaction |
+| [printing-business](https://github.com/ZephyrGraphic/printing-business) | Company profile website for the Sakinah Grafika printing business |
 
-## 📊 GitHub Stats
+## ▸ PLAYER STATS
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ZephyrGraphic&show_icons=true&theme=github_dark&hide_border=true" alt="Haikal's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZephyrGraphic&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+  <img src="./profile-summary-card-output/gruvbox/0-profile-details.svg" alt="Haikal's GitHub profile details" />
 </p>
 
-## 🎬 Beyond Code
+<p align="center">
+  <img height="165" src="./profile-summary-card-output/gruvbox/3-stats.svg" alt="Haikal's GitHub stats" />
+  <img height="165" src="./profile-summary-card-output/gruvbox/1-repos-per-language.svg" alt="Top languages by repository" />
+</p>
+
+<p align="center">
+  <img height="165" src="./profile-summary-card-output/gruvbox/2-most-commit-language.svg" alt="Top languages by commits" />
+  <img height="165" src="./profile-summary-card-output/gruvbox/4-productive-time.svg" alt="Haikal's productive time" />
+</p>
+
+## ▸ SIDE QUESTS
 
 - 📺 **Zephyr7K** — Indonesian AI horror shorts (PANGGILAN KETIGA, KAMAR PALING UJUNG, YANG MENJAGA JENAZAH): [youtube.com/@Zephyr-7K2](https://www.youtube.com/@Zephyr-7K2)
 - 📖 **GAIA ONLINE** — an original web novel, written chapter by chapter
 
-## 📫 Contact
+## ▸ CONTINUE? — Contact
 
 - GitHub — [@ZephyrGraphic](https://github.com/ZephyrGraphic)
 - YouTube — [@Zephyr-7K2](https://www.youtube.com/@Zephyr-7K2)
